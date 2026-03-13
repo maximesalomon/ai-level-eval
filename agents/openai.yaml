@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Level Eval"
+  short_description: "Assess Codex maturity and next steps"
+  default_prompt: "Use $ai-level-eval to assess my Codex setup, determine my current level, and give me the next concrete upgrade."
